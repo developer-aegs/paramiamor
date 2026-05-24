@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para mi amor</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="img/red_heart_43865.ico" type="image/x-icon">
+</head>
+<body>
+  <div class="welcome-screen" id="welcomeScreen">
+  <div class="welcome-card">
+    <div class="welcome-heart">❤</div>
+    <h1>Hola, mi amor</h1>
+    <p>
+      Hice esta página para ti, con nuestros recuerdos, mis palabras
+      y una canción que dice mucho de lo que siento.
+    </p>
+    <button id="startExperienceBtn">Entrar a nuestra historia</button>
+  </div>
+</div>
+
+<audio id="backgroundMusic" loop>
+  <source src="audio/no-hay-nadie-mas.mp3" type="audio/mpeg">
+</audio>
+  <div class="progress-bar" id="progressBar"></div>
+
+  <div class="floating-hearts" aria-hidden="true">
+    <span>❤</span><span>❤</span><span>❤</span><span>❤</span><span>❤</span><span>❤</span>
+  </div>
+
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand">
+        <span class="brand-icon">❤</span>
+        <span>Para mi amor</span>
+      </a>
+      <div class="nav-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#audio">Mensaje</a>
+        <a href="#galeria">Fotos</a>
+        <a href="#testamento">Testamento</a>
+        <a href="#promesa">Promesa</a>
+      </div>
+      <a class="btn btn-secondary mobile-only" href="#testamento">Leer carta</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <div class="eyebrow">✨ Un detalle hecho con todo mi corazón</div>
+          <h1>Hola, <span>mi amor.</span></h1>
+          <p class="hero-text">
+            Esta página es para ti. Para que guardes en un solo lugar lo que siento, lo que admiro de ti,
+            los recuerdos que hemos vivido y todo lo que todavía sueño construir contigo.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#testamento">Leer mi testamento ❤</a>
+            <a class="btn btn-secondary" href="#audio">Escuchar mi mensaje</a>
+          </div>
+        </div>
+
+        <div class="hero-photo-wrap reveal">
+          <div class="hero-photo-card">
+            <!-- CAMBIA ESTA RUTA POR TU FOTO PRINCIPAL -->
+            <img src="img/foto-principal.jpg" alt="El beso que resume lo que siento" />
+            <div class="photo-empty">
+              Coloca aquí tu foto principal<br />
+              <small>img/foto-principal.jpg</small>
+            </div>
+          </div>
+          <div class="memory-card">
+            <small>Desde que llegaste</small>
+            <p>Me llenaste de felicidad, alegría y una paz que no sabía que necesitaba.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="audio">
+      <div class="container">
+        <div class="audio-card glass-card reveal">
+          <div class="audio-visual">
+            <div class="pulse">▶</div>
+          </div>
+          <div class="audio-content">
+            <h2>Un mensajito para que lo escuches cuando me extrañes</h2>
+            <p>
+              Aquí puedes colocar una nota de voz grabada por ti, diciéndole lo que sientes o recordándole
+              un momento bonito de ustedes.
+            </p>
+            <!-- CAMBIA ESTA RUTA POR TU AUDIO. Puedes usar .mp3, .m4a o .wav -->
+            <audio controls>
+              <source src="audio/mensaje-para-mi-amor.mp3" type="audio/mpeg" />
+              Tu navegador no puede reproducir este audio.
+            </audio>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="razones">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span>Lo que eres para mí</span>
+          <h2>Las razones por las que te admiro</h2>
+          <p>
+            No solo te amo por cómo me haces sentir. También te admiro por tu fuerza,
+            tu corazón y la forma en que sigues adelante.
+          </p>
+        </div>
+
+        <div class="story-grid">
+          <article class="story-card reveal">
+            <div class="story-icon">💪</div>
+            <h3>Tu fuerza</h3>
+            <p>Eres una mujer luchadora, capaz de seguir adelante incluso cuando la vida pone trabas o momentos difíciles.</p>
+          </article>
+          <article class="story-card reveal">
+            <div class="story-icon">👩‍👦</div>
+            <h3>Tu amor como mamá</h3>
+            <p>Admiro profundamente cómo has sacado adelante a Mateo con amor, responsabilidad y valentía.</p>
+          </article>
+          <article class="story-card reveal">
+            <div class="story-icon">💗</div>
+            <h3>Tu corazón</h3>
+            <p>A pesar de todo lo que has vivido, me diste un espacio en tu vida y me enseñaste una forma muy bonita de amar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="galeria">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span>Nuestros recuerdos</span>
+          <h2>Fotos que cuentan nuestra historia</h2>
+          <p>
+            Cada foto tiene un significado especial: momentos juntos, detalles, risas, familia y recuerdos
+            que muestran lo bonito que han construido en todo este tiempo.
+          </p>
+        </div>
+
+        <div class="gallery">
+          <figure class="photo-tile large reveal"><img src="img/foto-1.jpg" alt="El beso que resume lo que siento"><figcaption>El beso que resume lo que siento</figcaption><div class="photo-empty">Foto grande<br>img/foto-1.jpg</div></figure>
+          <figure class="photo-tile reveal"><img src="img/foto-2.jpg" alt="Un momento simple, pero nuestro"><figcaption>Un momento simple, pero nuestro</figcaption><div class="photo-empty">Foto 2<br>img/foto-2.jpg</div></figure>
+          <figure class="photo-tile reveal"><img src="img/foto-3.jpg" alt="Cualquier camino es bonito si voy contigo"><figcaption>Cualquier camino es bonito si voy contigo</figcaption><div class="photo-empty">Foto 3<br>img/foto-3.jpg</div></figure>
+          <figure class="photo-tile reveal"><img src="img/foto-4.jpg" alt="Entre risas, luces y locuras"><figcaption>Entre risas, luces y locuras</figcaption><div class="photo-empty">Foto 4<br>img/foto-4.jpg</div></figure>
+          <figure class="photo-tile reveal"><img src="img/foto-5.jpg" alt="Nosotros sin poses, solo siendo felices"><figcaption>Nosotros sin poses, solo siendo felices</figcaption><div class="photo-empty">Foto 5<br>img/foto-5.jpg</div></figure>
+          <figure class="photo-tile reveal"><img src="img/foto-6.jpg" alt="Acompañarte también es una forma de amarte"><figcaption>Acompañarte también es una forma de amarte</figcaption><div class="photo-empty">Foto 6<br>img/foto-6.jpg</div></figure>
+          <figure class="photo-tile reveal"><img src="img/foto-7.jpg" alt="Mi beso favorito, en cualquier lugar"><figcaption>Mi beso favorito, en cualquier lugar</figcaption><div class="photo-empty">Foto 7<br>img/foto-7.jpg</div></figure>
+          <figure class="photo-tile reveal"><img src="img/foto-8.jpg" alt="Dos años eligiéndonos con amor"><figcaption>Dos años eligiéndonos con amor</figcaption><div class="photo-empty">Foto 8<br>img/foto-8.jpg</div></figure>
+          <figure class="photo-tile wide reveal"><img src="img/foto-9.jpg" alt="Un pedacito de familia y ternura"><figcaption>Un pedacito de familia y ternura</figcaption><div class="photo-empty">Foto 9<br>img/foto-9.jpg</div></figure>
+          <figure class="photo-tile reveal"><img src="img/foto-10.jpg" alt="Hasta lo más simple contigo se vuelve especial"><figcaption>Hasta lo más simple contigo se vuelve especial</figcaption><div class="photo-empty">Foto 10<br>img/foto-10.jpg</div></figure>
+          <figure class="photo-tile reveal"><img src="img/foto-11.jpg" alt="Celebrar la vida contigo a mi lado"><figcaption>Celebrar la vida contigo a mi lado</figcaption><div class="photo-empty">Foto 11<br>img/foto-11.jpg</div></figure>
+          <figure class="photo-tile reveal"><img src="img/foto-12.jpg" alt="Tu lado tierno que también me enamora"><figcaption>Tu lado tierno que también me enamora</figcaption><div class="photo-empty">Foto 12<br>img/foto-12.jpg</div></figure>
+          <figure class="photo-tile reveal"><img src="img/foto-13.jpg" alt="La mamá increíble que admiro tanto"><figcaption>La mamá increíble que admiro tanto</figcaption><div class="photo-empty">Foto 13<br>img/foto-13.jpg</div></figure>
+          <figure class="photo-tile wide reveal"><img src="img/foto-14.jpg" alt="Momentos de familia que guardo en el corazón"><figcaption>Momentos de familia que guardo en el corazón</figcaption><div class="photo-empty">Foto 14<br>img/foto-14.jpg</div></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="testamento">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span>Mi testamento</span>
+          <h2>Todo lo que siento por ti</h2>
+          <p>
+            Lo escribí con el corazón, porque a veces las palabras se quedan cortas cuando intento explicar
+            todo lo que significas para mí.
+          </p>
+        </div>
+
+        <div class="letter-wrap glass-card reveal">
+          <div class="letter-toolbar">
+            <h3>Para ti, mi amor ❤</h3>
+            <button class="btn btn-secondary" id="copyLetter" type="button">Copiar texto</button>
+          </div>
+
+          <article class="letter" id="letterText">
+            <p class="greeting">Hola, mi amor.</p>
+            <p>La verdad, no sabía cómo empezar a redactar esto que me pediste, porque son tantas cosas las que siento por ti que siento que algunas palabras se quedan cortas. A veces quisiera poder explicarte todo lo que llevo dentro, pero no es fácil resumir en unas líneas todo lo que significas para mí.</p>
+            <p>Eres lo más hermoso que me ha pasado en la vida. Eres tan perfecta para mí, tan bella, tan divina, que a veces me pregunto si realmente merezco todo el amor que me das. Desde que llegaste a mi vida, me llenaste de felicidad, de alegría y de una paz que no sabía que necesitaba. Por primera vez me sentí completo, y supe que el amor de verdad había tocado mi puerta. Sentí que Dios me había mandado un ángel para compartir mi vida, mis días, mis sueños y mi corazón.</p>
+            <p>Desde el día en que nos conocimos y empezamos a estar juntos, me di cuenta de que quería estar contigo por el resto de mi vida. Me di cuenta de que te amaba y que te amo más que a nada ni a nadie en este mundo. No sé qué haría sin ti, mi amor. No sé qué haría si un día no estuvieras a mi lado, porque tú te has vuelto una parte muy importante de mí, de mi felicidad y de mi vida.</p>
+            <p>Admiro muchas cosas de ti. Admiro la mujer fuerte que eres, la persona luchadora que no se rinde, que sigue adelante a pesar de las dificultades, de las trabas y de los tropiezos. Admiro cómo buscas cumplir tus sueños, cómo te esfuerzas cada día y, sobre todo, admiro la gran mamá que eres. Eres increíble, mi amor. De verdad, yo pienso en todo lo que has pasado y siento que tal vez yo no hubiera podido con tanto, tal vez me hubiera rendido. Pero tú no. Tú seguiste adelante, luchaste, te levantaste y sacaste adelante a Mateo tú sola, sin depender de nadie más. Eso me hace admirarte muchísimo, porque eres una mujer muy fuerte, muy valiente y muy capaz.</p>
+            <p>Y aun así, a pesar de todo lo que llevas sobre tus hombros, me diste un espacio en tu vida y en tu corazón. Me permitiste entrar, quererte, amarte y también recibir de ti todo el amor que podías darme. Eso me hace sentir tan feliz, tan amado y tan afortunado. A veces siento que tal vez no soy suficiente para ti, pero agradezco a Dios porque me elegiste a mí. Elegiste hacer una vida conmigo, elegiste tener una relación conmigo, elegiste seguir a mi lado, y mira cuánto tiempo ha pasado ya: más de dos años.</p>
+            <p>Hemos pasado por muchas cosas, mi amor. Han existido problemas, errores, momentos difíciles y días en los que quizá los dos nos sentimos mal. Pero, a pesar de todo, seguimos aquí. Seguimos de pie, seguimos juntos y seguimos eligiéndonos. Y eso para mí vale demasiado, porque al final, por encima de todo lo malo, siempre hemos decidido que lo más importante es el amor que sentimos el uno por el otro.</p>
+
+            <div class="quote-card">
+              <p>Te quiero a ti y nada más.</p>
+            </div>
+            <p>Yo, hijita, sinceramente espero de todo corazón que Dios me permita estar contigo el resto de mi vida. No quiero a nada ni a nadie más que a ti. Te quiero a ti y nada más. Todavía recuerdo todos esos sueños que hemos hablado, esos sueños que queremos cumplir juntos: formar una familia, tener un hogar, tener nuestras cosas, ser independientes, vivir tranquilos, tener nuestros hijos, nuestras mascotas y llegar juntos hasta viejitos. Y de verdad, no habría nada que me hiciera más feliz que poder vivir todo eso contigo.</p>
+            <p>Yo te prometo que te voy a amar y te amaré siempre. Pase lo que pase, mi mayor deseo va a ser estar contigo y compartir mi vida a tu lado. Tal vez ahora no puedo prometerte muchas cosas materiales. Tal vez todavía no tengo mucho dinero ni las posibilidades de darte todo lo que mereces, ni de bajarte la luna como quisiera. Pero te prometo, mi amor, que cuando todo esto cambie, cuando termine la universidad, cuando empiece a trabajar, cuando pueda valerme por mí mismo y construir algo mejor, todo será diferente.</p>
+            <p>Sé que a veces te puedes sentir triste o frustrada porque no puedo ir a verte tan seguido como quisiera, porque no puedo estar contigo todos los días, y créeme que yo también te extraño muchísimo. Me duele no poder estar siempre ahí, abrazarte, acompañarte o verte cada vez que te necesito. Pero quiero esforzarme más por ti. Como te prometí, voy a tratar de ir los miércoles en la mañana y los jueves ir a recogerte para llevarte a la universidad, aunque sea una forma pequeña de compensar todo ese tiempo que no puedo estar contigo.</p>
+            <p>Pero te prometo algo, mi amor: el día en que todo cambie y pueda darte más, no te va a faltar nada. Todo lo que esté en mis manos te lo voy a dar, porque eso es lo que tú mereces. Mereces todo el amor del mundo. Mereces que te traten bien, que te cuiden, que te valoren y que te amen como lo que eres: una reina, una princesa, una mujer maravillosa.</p>
+            <p>Me encantas, mi amor. Me encantas de pies a cabeza. Eres espectacular, eres hermosa, eres divina. Y aunque a veces tú no te sientas segura de tu cuerpo o no te guste algo de ti, quiero que sepas que para mí eres lo más bonito que he podido ver y apreciar. Para mí, seas como seas, siempre vas a ser perfecta. Tu belleza no se acaba ni se va a acabar nunca, porque yo siempre voy a estar enamorado de la misma mujer que me enamoró desde el principio.</p>
+            <p>Todavía recuerdo la primera vez que te vi. Sentí mariposas en el estómago, me puse nervioso, no sabía cómo reaccionar ni qué hacer. Pero ese día sí supe algo: que no quería irme sin darte un beso antes de despedirnos. Después de nuestra primera cita, de nuestra primera salida, sentí que entre los dos había algo especial. Sentí que tú y yo queríamos algo más, que había algo bonito naciendo entre nosotros.</p>
+            <p>Y hoy, después de más de dos años, sigo queriendo construir algo contigo. No quiero que esto se acabe aquí. Hemos pasado por tanto, hemos luchado tanto, hemos sentido dolor, tristeza, alegría, amor y esperanza, que no sería justo dejar que todo termine así. Porque lo nuestro no ha sido cualquier cosa. Lo nuestro ha sido una historia real, con momentos buenos y malos, pero llena de amor.</p>
+            <p>Me siento tan amado, tan afortunado y tan feliz por tener una mujer como tú a mi lado. Una mujer que me apoya, que me da todo el amor que está en sus manos, que me hace sentir feliz, completo y especial. Eso eres para mí, mi amor: la mujer que llegó a mi vida un día cualquiera en 2024 para llenarme de felicidad durante estos más de dos años.</p>
+            <p>Te agradezco por todo. Por los días bonitos, por los momentos especiales, por las primeras veces que vivimos juntos y hasta por las cosas malas que nos tocaron pasar. Porque incluso esos momentos difíciles nos enseñaron a amarnos mejor, a entendernos, a respetarnos y a valorar más lo que tenemos. Tal vez fueron momentos duros, sí, pero salimos de ellos y seguimos adelante, dándonos el amor que sentimos que el otro merece.</p>
+            <p>Gracias por no rendirte conmigo. Gracias por hacerme querer ser mejor persona, mejor hombre y alguien distinto. Alguien en quien tú puedas confiar, alguien con quien te puedas sentir segura, alguien a quien puedas entregarle tu amor, tu cariño y tus sentimientos sin miedo.</p>
+            <p>Gracias, mi amor, por todo lo bueno, por todo lo malo y por lo más hermoso que me has dado. Nunca en mi vida había vivido momentos tan bonitos como los que he vivido contigo. Me has enseñado muchas cosas, me has hecho sentir amado de una manera que jamás había sentido, y me siento feliz porque todo eso lo viví contigo y con nadie más.</p>
+            <p>No sé qué pueda pasar mañana. La vida puede cambiar, pueden pasar mil cosas, pero lo que sí quiero que sepas es que hoy, mañana y siempre, te voy a amar con toda mi alma y con todo mi ser. Te amo de la forma más sincera posible, porque gracias a ti me siento un hombre completo. Me siento feliz, me siento amado y siento que tengo a mi lado a una mujer maravillosa.</p>
+            <p>Cada vez que estoy contigo, cada vez que me das un beso, cada vez que me dices algo bonito o tienes un detalle conmigo, me haces sentir el hombre más amado del mundo. Y eso no tiene precio.</p>
+            <p>Te amo mucho, mi amor. Te adoro con todo mi corazón. Gracias por este amor tan bonito, por esta relación tan hermosa y por tu compañía sincera durante todo este tiempo. Gracias por existir, por elegirme y por seguir aquí conmigo.</p>
+            <p>Y si este es un testamento de lo que siento por ti, entonces quiero dejar escrito lo más importante: te amo, te admiro, te respeto, te elijo y deseo pasar el resto de mi vida contigo.</p>
+            <p class="signature">Te amo muchísimo, mi amor.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="camino">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span>Nuestro camino</span>
+          <h2>Lo que hemos vivido y lo que quiero contigo</h2>
+          <p>Una pequeña línea de tiempo para recordar que lo nuestro no es cualquier cosa.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-dot">✨</div>
+            <div class="timeline-content">
+              <h3>Cuando llegaste a mi vida</h3>
+              <p>Un día cualquiera llegaste y empezaste a llenar mi vida de felicidad, cariño y una forma de amor que no había sentido antes.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot">💘</div>
+            <div class="timeline-content">
+              <h3>Nuestra primera cita</h3>
+              <p>Recuerdo los nervios, las mariposas y ese momento en el que supe que no quería despedirme sin darte un beso.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot">🤍</div>
+            <div class="timeline-content">
+              <h3>Más de dos años juntos</h3>
+              <p>Hemos vivido momentos bonitos, momentos difíciles, errores y aprendizajes, pero seguimos aquí, eligiéndonos.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-dot">🏡</div>
+            <div class="timeline-content">
+              <h3>El futuro que sueño</h3>
+              <p>Quiero un hogar contigo, nuestra familia, nuestras cosas, nuestras mascotas y una vida juntos hasta viejitos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="promesa">
+      <div class="container">
+        <div class="final-card glass-card reveal">
+          <h2>Mi promesa para ti</h2>
+          <p>
+            No puedo prometerte una vida perfecta, pero sí puedo prometerte que voy a seguir esforzándome por ti,
+            por nosotros y por el futuro que soñamos. Quiero amarte, cuidarte, respetarte y hacerte sentir cada día
+            lo importante que eres para mí.
+          </p>
+          <button class="btn btn-primary" id="heartButton" type="button">Toca aquí, mi amor ❤</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Hecho con amor para <strong>la mujer que más amo</strong>. ❤
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
